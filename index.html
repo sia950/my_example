@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <title>Dormitory</title>
+</head>
+
+
+<body>
+    <!-- -------------header-------- -->
+    <header>
+
+        <div class="container">
+            <div class="first-part-header-wrapper">
+                <a href="#">
+                    <img src="./assets/Logo-1.svg" alt="Dormitory Almaty Satbayev" class="logo">
+
+                    <img src="./assets/burger.svg" alt="menu" class="menu-icon">
+                </a>
+
+                <div class="dropdown-sign-in-wrapper">
+                    <div class="lang-dropdown">
+                        <button class="lang-toggle">RU ▾</button>
+                        <ul class="lang-menu">
+                            <li><a href="./html-kz/index-kz.html">KZ</a></li>
+                            <li><a href="./index-eng.html">EN</a></li>
+                        </ul>
+                    </div>
+                    <script>
+                        document.querySelector('.lang-toggle').addEventListener('click', () => {
+                            document.querySelector('.lang-menu').classList.toggle('show');
+                        });
+
+                        window.addEventListener('click', function (e) {
+                            if (!e.target.closest('.lang-dropdown')) {
+                                document.querySelector('.lang-menu').classList.remove('show');
+                            }
+                        });
+                    </script>
+                    <div>
+                        <a href="./html/sign-in.html" class="sign-in">Войти</a>
+                    </div>
+                </div>
+            </div>
+            <nav>
+                <ul class="menu-wrapper">
+                    <li><a href="https://satbayev.university/ru" class="menu-link">SU</a></li>
+                    <li><a href="#" class="menu-link selected">Главная</a></li>
+                    <li><a href="./html/dormitory.html" class="menu-link">Общежития</a></li>
+                    <li><a href="#" class="menu-link">Статистика</a></li>
+                    <li><a href="#" class="menu-link">Аналитика</a></li>
+                    <li><a href="./html/uni.html" class="menu-link">Академические партнёрства</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- --------------end header--------- -->
+
+    <!-- ---------------section first-------- -->
+    <section>
+        <div class="container">
+            <div class="main-info-wrapper">
+                <div class="main-info">
+                    <div class="main-text">
+                        <h1>Электронное Общежитие Satbayev University</h1>
+                        <p>Цифровая платформа для управления заселением, подачей заявок, контроля мест проживания и
+                            взаимодействия с
+                            администрацией общежитий. Сайт предоставляет подробную справочную информацию по всем
+                            аспектам
+                            использования системы: от регистрации и подачи заявки до правил проживания и выхода.</p>
+                    </div>
+                    <button class="button">Личный кабинет</button>
+                </div>
+
+                <div class="overall-statistic-wrapper">
+                    <div class="regist-static">
+                        <h2 class="h-second">Зарегестрировано студентов</h2>
+                        <span class="span">314307</span>
+                        <a href="#" class="regist-link-statics">посмотреть статистику</a>
+                    </div>
+                    <div class="telegram-wrapper">
+                        <a href="#"><img src="./assets/OIP.jpg" alt="Telegram Dormitory Almaty" class="qr"></a>
+                        <a href="#" class="regist-link">Telegram группа @DSAlmaty</a>
+                    </div>
+                </div>
+
+                <div class="apply-docs-wrapper">
+                    <h2 class="h-apply">Подача заявки на заселение</h2>
+                    <div class="wrapper-link">
+                        <a href="#" class="question-link">Как подать заявку на место в общежитии?</a>
+                        <a href="#" class="question-link">Какие документы необходимо прикрепить?</a>
+                        <a href="#" class="question-link">Кто имеет право подать заявку на заселение?</a>
+                        <a href="#" class="question-link">Когда открывается подача заявок на заселение?</a>
+                        <a href="#" class="question-link">На какой срок выдаётся место в общежитии?</a>
+                        <a href="#" class="question-link">Как оплатить проживание в общежитии?</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-------------section end------------->
+
+    <!--------section second ----------->
+    <section class="find-application">
+        <div class="container">
+            <h2 class="h-application">Поиск заявки</h2>
+            <div class="Form">
+                <form id="chipForm">
+                    <h3 class="h-iin">Индивидуальный Идентификационный номер</h3>
+                    <div class="code-inputs">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char1">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char2">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char3">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char4">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char5">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char6">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char7">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char8">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char9">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char10">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char11">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char12">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char13">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char14">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char15">
+                    </div>
+                    <div class="buttons">
+                        <button type="reset">Очистить</button>
+                        <button type="submit">Найти</button>
+                    </div>
+                </form>
+            </div>
+            <script>
+                const form = document.getElementById('chipForm');
+                const inputs = document.querySelectorAll('.code-inputs input');
+
+                inputs.forEach((input, index) => {
+                    input.addEventListener('input', (e) => {
+                        let value = e.target.value.replace(/\D/g, '');
+                        e.target.value = value;
+
+                        if (value && index < inputs.length - 1) {
+                            inputs[index + 1].focus();
+                        }
+                    });
+
+                    input.addEventListener('keydown', (e) => {
+                        if (e.key === 'Backspace' && !input.value && index > 0) {
+                            inputs[index - 1].focus();
+                        }
+                    });
+                });
+
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    let iin = '';
+                    let allFilled = true;
+
+                    inputs.forEach(input => {
+                        if (!input.value) {
+                            allFilled = false;
+                        }
+                        iin += input.value;
+                    });
+
+                    if (!allFilled) {
+                        alert('Пожалуйста, введите все 15 цифр ИИН.');
+                        return;
+                    }
+
+                    // Пример "проверки": если последняя цифра 5 — зарегистрирован
+                    const isRegistered = iin.endsWith('5');
+
+                    if (isRegistered) {
+                        alert('✅ Пользователь зарегистрирован.');
+                    } else {
+                        alert('❌ Пользователь не найден.');
+                    }
+
+                    // Для отладки
+                    console.log('ИИН:', iin);
+                });
+            </script>
+
+
+        </div>
+
+    </section>
+    <!--------------section second end-------->
+
+    <!-----------section third---------->
+    <section>
+        <div class="container">
+            <div>
+                <h2 class="h-what">Что можно сделать на <span id="highlited">Satbayev Dormitory</span></h2>
+                <div class="column-wrapper">
+                    <div class="column-item">
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/application.svg" alt="Информация об Общежитие" class="svg-img">
+                                Подать заявку на заселение
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/rules.svg" alt="Информация об Общежитие" class="svg-img">
+                                Правила проживания
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/registration.svg" alt="Информация об Общежитие" class="svg-img">
+                                Зарегистрироваться в поликлинике общежития
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column-item">
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/check-money.svg" alt="Информация об Общежитие" class="svg-img">
+                                Проверить оплату
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/cleaning-graphs.svg" alt="Информация об Общежитие" class="svg-img">
+                                График проверок комнат
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/bans.svg" alt="Информация об Общежитие" class="svg-img">
+                                Протокол нарушений
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column-item">
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/check-free-beds.svg" alt="Информация об Общежитие" class="svg-img">
+                                Просмотр свободных мест
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/tech-support.svg" alt="Информация об Общежитие" class="svg-img">
+                                Запрос на тех. обслуживание
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="./assets/problem.svg" alt="Информация об Общежитие" class="svg-img">
+                                Сообщить о проблеме
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ----------section third end------- -->
+
+    <!-- -------section forth--------- -->
+    <section class="section-instruction">
+        <div class="container">
+            <h2 class="h-instruction">Как подать заявку на заселение</h2>
+            <div class="instruction-wrap">
+                <div class="steps">
+                    <div class="column-first">
+                        <div class="step">
+                            <div class="circle">1</div>
+                            <p>Перейти в "Личный кабинет студента"</p>
+                        </div>
+                        <div class="step">
+                            <div class="circle">3</div>
+                            <p>Заполнить данные о себе</p>
+                        </div>
+                        <div class="step">
+                            <div class="circle">5</div>
+                            <p>Выбрать общежитие и комнату</p>
+                        </div>
+                        <div class="btn-regist">
+                            <a href="#" class="register-link">Зарегистрироваться</a>
+                        </div>
+                    </div>
+
+                    <div class="column-second">
+                        <div class="step">
+                            <div class="circle">2</div>
+                            <p>Подать заявку на общежитие</p>
+                        </div>
+                        <div class="step">
+                            <div class="circle">4</div>
+                            <p>Загрузить необходимые документы</p>
+                        </div>
+                        <div class="btn-youtube">
+                            <a href="" class="view-youtube">Смотреть видеоинструкцию</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="video">
+                    <iframe src="https://www.youtube.com/embed/ИД_ВИДЕО" title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ---------section forth end-------- -->
+
+    <!-- --------section fifth--------- -->
+    <section class="faq">
+        <div class="container">
+            <h2>Часто задаваемые вопросы</h2>
+            <details>
+                <summary>Как получить место в общежитии?</summary>
+                <p>Для получения места необходимо подать заявление через личный кабинет студента или обратиться в
+                    деканат.
+                </p>
+            </details>
+            <details>
+                <summary>Сколько стоит проживание в общежитии?</summary>
+                <p>Стоимость зависит от типа общежития и региона, в среднем от 5 000 до 20 000 тенге в месяц.</p>
+            </details>
+            <details>
+                <summary>Можно ли выбрать комнату или соседей?</summary>
+                <p>Как правило, распределение комнат осуществляется администрацией, но можно оставить пожелания при
+                    подаче
+                    заявления.</p>
+            </details>
+            <details>
+                <summary>Какие правила проживания в общежитии?</summary>
+                <p>Правила включают соблюдение тишины, недопущение нарушений порядка и поддержание чистоты в комнате и
+                    местах общего пользования.</p>
+            </details>
+            <details>
+                <summary>Куда обращаться при проблемах в общежитии?</summary>
+                <p>В случае проблем следует обратиться к коменданту общежития или в студенческий совет. Так же на сайте
+                    во
+                    вкладке возможности есть запрос на тех.обслуживание</p>
+            </details>
+        </div>
+    </section>
+    <!-- -----------section fifth end------- -->
+
+    <!-- section---sixth----- -->
+    <section class="possibility">
+        <div class="container">
+            <h2 class="possibility-h"> Возможности Satbayev Dormitory</h2>
+            <div class="possibility-img">
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ----------footer start---------- -->
+    <footer>
+        <div class="container">
+            <a href="#"><img src="./assets/Logo-1.svg" alt="Dormitory Almaty Satbayev" class="logo"></a>
+            <div class="footer-wrapper">
+                <h2>Электронное Общежитие Satbayev University</h2>
+                <a href="#" class="a-rules">Пользовательское соглашение</a>
+                <a href="#" class="a-rules">Политика конфиденциальности</a>
+                <span class="whom-footer">Разработка от Satbayev University</span>
+                <p class="p">2025 © <a href="https://satbayev.university/ru" target="_blank"
+                        class="cite">SATBAYEV.KZ</a>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>

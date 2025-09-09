@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/sign-in.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <title>Sign-in-or-Registrate</title>
+</head>
+
+<body>
+    <section class="window-wrap">
+        <div class="window">
+
+            <div class="dropdown-sign-in-wrapper">
+                <div>
+                    <h1>Satbayev Dormitory</h1>
+                </div>
+                <div class="lang-dropdown">
+                    <button class="lang-toggle">RU ▾</button>
+                    <ul class="lang-menu">
+                        <li><a href="../html-kz/sign-in-kz.html">KZ</a></li>
+                        <li><a href="./index-eng.html">EN</a></li>
+                    </ul>
+                </div>
+                <script>
+                    document.querySelector('.lang-toggle').addEventListener('click', () => {
+                        document.querySelector('.lang-menu').classList.toggle('show');
+                    });
+
+                    window.addEventListener('click', function (e) {
+                        if (!e.target.closest('.lang-dropdown')) {
+                            document.querySelector('.lang-menu').classList.remove('show');
+                        }
+                    });
+                </script>
+            </div>
+
+            <span class="welcome">Добро пожаловать!</span>
+
+            <form action="some.js" method="post" class="form">
+                <label for="123">Заполнить для регистрации / входа</label>
+                <input id="123" type="email" placeholder="Телефон или адрес эл. почты">
+                <input id="345" type="password" placeholder="Введите пароль">
+                <input type="submit" value="Отправить" class="submit">
+            </form>
+            <a href="#">Забыли пароль?
+            </a>
+        </div>
+    </section>
+</body>
+
+</html>

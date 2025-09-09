@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <title>Dormitory</title>
+</head>
+
+
+<body>
+    <!-- -------------header-------- -->
+    <header>
+
+        <div class="container">
+            <div class="first-part-header-wrapper">
+                <a href="#">
+                    <img src="../assets/Logo-1.svg" alt="Dormitory Almaty Satbayev" class="logo">
+
+                    <img src="../assets/burger.svg" alt="menu" class="menu-icon">
+                </a>
+
+                <div class="dropdown-sign-in-wrapper">
+                    <div class="lang-dropdown">
+                        <button class="lang-toggle">KZ ▾</button>
+                        <ul class="lang-menu">
+                            <li><a href="../index.html">RU</a></li>
+                            <li><a href="./index-eng.html">EN</a></li>
+                        </ul>
+                    </div>
+                    <script>
+                        document.querySelector('.lang-toggle').addEventListener('click', () => {
+                            document.querySelector('.lang-menu').classList.toggle('show');
+                        });
+
+                        window.addEventListener('click', function (e) {
+                            if (!e.target.closest('.lang-dropdown')) {
+                                document.querySelector('.lang-menu').classList.remove('show');
+                            }
+                        });
+                    </script>
+                    <div>
+                        <a href="../html-kz/sign-in-kz.html" class="sign-in">Кіру</a>
+                    </div>
+                </div>
+            </div>
+            <nav>
+                <ul class="menu-wrapper">
+                    <li><a href="https://satbayev.university/ru" class="menu-link">SU</a></li>
+                    <li><a href="#" class="menu-link selected">Басты бет</a></li>
+                    <li><a href="../html-kz/dormitory-kz.html" class="menu-link">Жатақханалар</a></li>
+                    <li><a href="#" class="menu-link">Статистика</a></li>
+                    <li><a href="#" class="menu-link">Аналитика</a></li>
+                    <li><a href="../html-kz/uni-kz.html" class="menu-link">Академиялық серіктестіктер</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!-- --------------end header--------- -->
+
+    <!-- ---------------section first-------- -->
+    <section>
+        <div class="container">
+            <div class="main-info-wrapper">
+                <div class="main-info">
+                    <div class="main-text">
+                        <h1>Satbayev University Электрондық Жатақханасы</h1>
+                        <p>Қоныстануды басқаруға, өтініш беруге, тұрғылықты жерді бақылауға арналған сандық платформа және
+                            өзара әрекеттесу
+                            жатақхана әкімшілігі. Сайт барлық нәрселер туралы толық ақпарат береді
+                            аспектілері
+                            жүйені пайдалану: тіркеуден және өтініш беруден бастап тұру және шығу ережелеріне дейін.</p>
+                    </div>
+                    <button class="button">Жеке кабинет</button>
+                </div>
+
+                <div class="overall-statistic-wrapper">
+                    <div class="regist-static">
+                        <h2 class="h-second">Тіркелген студенттер</h2>
+                        <span class="span">314307</span>
+                        <a href="#" class="regist-link-statics">статистиканы қарау</a>
+                    </div>
+                    <div class="telegram-wrapper">
+                        <a href="#"><img src="../assets/OIP.jpg" alt="Telegram Dormitory Almaty" class="qr"></a>
+                        <a href="#" class="regist-link">Telegram тобы @DSAlmaty</a>
+                    </div>
+                </div>
+
+                <div class="apply-docs-wrapper">
+                    <h2 class="h-apply">Қоныстануға өтінім беру</h2>
+                    <div class="wrapper-link">
+                        <a href="#" class="question-link">Жатақханаға қалай өтініш беруге болады?</a>
+                        <a href="#" class="question-link">Қандай құжаттарды тіркеу керек?</a>
+                        <a href="#" class="question-link">Қоныстануға кім өтініш беруге құқылы?</a>
+                        <a href="#" class="question-link">Қоныстануға өтініш беру қашан ашылады?</a>
+                        <a href="#" class="question-link">Жатақханада қандай мерзімге орын беріледі?</a>
+                        <a href="#" class="question-link">Жатақханада тұруды қалай төлеуге болады?</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-------------section end------------->
+
+    <!--------section second ----------->
+    <section class="find-application">
+        <div class="container">
+            <h2 class="h-application">Өтінімді іздеу</h2>
+            <div class="Form">
+                <form id="chipForm">
+                    <h3 class="h-iin">Жеке сәйкестендіру нөмірі</h3>
+                    <div class="code-inputs">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char1">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char2">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char3">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char4">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char5">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char6">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char7">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char8">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char9">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char10">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char11">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char12">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char13">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char14">
+                        <input type="text" maxlength="1" inputmode="numeric" pattern="\d*" name="char15">
+                    </div>
+                    <div class="buttons">
+                        <button type="reset">Тазалау</button>
+                        <button type="submit">Табу</button>
+                    </div>
+                </form>
+            </div>
+            <script>
+                const form = document.getElementById('chipForm');
+                const inputs = document.querySelectorAll('.code-inputs input');
+
+                inputs.forEach((input, index) => {
+                    input.addEventListener('input', (e) => {
+                        let value = e.target.value.replace(/\D/g, '');
+                        e.target.value = value;
+
+                        if (value && index < inputs.length - 1) {
+                            inputs[index + 1].focus();
+                        }
+                    });
+
+                    input.addEventListener('keydown', (e) => {
+                        if (e.key === 'Backspace' && !input.value && index > 0) {
+                            inputs[index - 1].focus();
+                        }
+                    });
+                });
+
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+
+                    let iin = '';
+                    let allFilled = true;
+
+                    inputs.forEach(input => {
+                        if (!input.value) {
+                            allFilled = false;
+                        }
+                        iin += input.value;
+                    });
+
+                    if (!allFilled) {
+                        alert('ЖСН-нің барлық 15 цифрын енгізіңіз.');
+                        return;
+                    }
+
+                    // Пример "проверки": если последняя цифра 5 — зарегистрирован
+                    const isRegistered = iin.endsWith('5');
+
+                    if (isRegistered) {
+                        alert('✅ Пайдаланушы тіркелген.');
+                    } else {
+                        alert('❌ Пайдаланушы табылмады.');
+                    }
+
+                    // Для отладки
+                    console.log('ЖСН:', iin);
+                });
+            </script>
+
+
+        </div>
+
+    </section>
+    <!--------------section second end-------->
+
+    <!-----------section third---------->
+    <section>
+        <div class="container">
+            <div>
+                <h2 class="h-what"><span id="highlited">Satbayev University-де </span>не істеуге болады</h2>
+                <div class="column-wrapper">
+                    <div class="column-item">
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/application.svg" alt="Қоныстануға өтініш беру" class="svg-img">Қоныстануға өтініш беру
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/rules.svg" alt="Тұру ережелері" class="svg-img">Тұру ережелері
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/registration.svg" alt="Жатақхана емханасында тіркелу" class="svg-img">
+                                Жатақхана емханасында тіркелу
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column-item">
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/check-money.svg" alt="Төлемді тексеріңіз" class="svg-img">
+                                Төлемді тексеріңіз
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/cleaning-graphs.svg" alt="Бөлмені тексеру кестесі" class="svg-img">
+                                Бөлмені тексеру кестесі
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/bans.svg" alt="Бұзушылықтар хаттамасы" class="svg-img">
+                                Бұзушылықтар хаттамасы
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column-item">
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/check-free-beds.svg" alt="Бос орындарды қарау" class="svg-img">
+                                Бос орындарды қарау
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/tech-support.svg" alt="Техникалық қызмет көрсету туралы сұрау" class="svg-img">
+                                Техникалық қызмет көрсету туралы сұрау
+                            </a>
+                        </div>
+                        <div class="how-what">
+                            <a href="#" class="img-wrapper">
+                                <img src="../assets/problem.svg" alt="Мәселе туралы хабарлау" class="svg-img">
+                                Мәселе туралы хабарлау
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ----------section third end------- -->
+
+    <!-- -------section forth--------- -->
+    <section class="section-instruction">
+        <div class="container">
+            <h2 class="h-instruction">Қоныстануға қалай өтініш беруге болады</h2>
+            <div class="instruction-wrap">
+                <div class="steps">
+                    <div class="column-first">
+                        <div class="step">
+                            <div class="circle">1</div>
+                            <p>"Студенттің жеке кабинетіне"өтіңіз</p>
+                        </div>
+                        <div class="step">
+                            <div class="circle">3</div>
+                            <p>Өзіңіз туралы мәліметтерді толтырыңыз</p>
+                        </div>
+                        <div class="step">
+                            <div class="circle">5</div>
+                            <p>Жатақхана мен бөлмені таңдаңыз</p>
+                        </div>
+                        <div class="btn-regist">
+                            <a href="#" class="register-link">Тіркелу</a>
+                        </div>
+                    </div>
+
+                    <div class="column-second">
+                        <div class="step">
+                            <div class="circle">2</div>
+                            <p>Жатақханаға өтініш беру</p>
+                        </div>
+                        <div class="step">
+                            <div class="circle">4</div>
+                            <p>Қажетті құжаттарды жүктеу</p>
+                        </div>
+                        <div class="btn-youtube">
+                            <a href="" class="view-youtube">Бейне нұсқаулықты қараңыз</a>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="video">
+                    <iframe src="https://www.youtube.com/embed/ИД_ВИДЕО" title="YouTube video player" frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen></iframe>
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- ---------section forth end-------- -->
+
+    <!-- --------section fifth--------- -->
+    <section class="faq">
+        <div class="container">
+            <h2>Жиі қойылатын сұрақтар</h2>
+            <details>
+                <summary>Жатақханадан қалай орын алуға болады?</summary>
+                <p>Орын алу үшін студенттің жеке кабинеті арқылы өтініш беру немесе өтініш беру қажет
+                    деканат.
+                </p>
+            </details>
+            <details>
+                <summary>Жатақханада тұру қанша тұрады?</summary>
+                <p>Құны жатақхана түріне және аймаққа байланысты, айына орта есеппен 5 000-нан 20 000 теңгеге дейін.</p>
+            </details>
+            <details>
+                <summary>Бөлмені немесе көршілерді таңдауға бола ма?</summary>
+                <p>Әдетте, бөлмелерді бөлуді әкімшілік жүзеге асырады, бірақ сіз өз тілектеріңізді қалдыра аласыз
+                    беру
+                    өтініштер.</p>
+            </details>
+            <details>
+                <summary>Жатақханада тұрудың қандай ережелері бар?</summary>
+                <p>Ережелерге тыныштықты сақтау, тәртіпті бұзбау және бөлмені таза ұстау және
+                    жалпы пайдалану орындарында.</p>
+            </details>
+            <details>
+                <summary>Жатақханадағы проблемалар үшін қайда жүгіну керек?</summary>
+                <p>Егер проблемалар туындаса, жатақхана комендантына немесе студенттер кеңесіне жүгіну керек. Сондай ақ сайтта мүмкіндіктер қойындысында техникалық қызмет көрсетуге сұраныс бар</p>
+            </details>
+        </div>
+    </section>
+    <!-- -----------section fifth end------- -->
+
+    <!-- section---sixth----- -->
+    <section class="possibility">
+        <div class="container">
+            <h2 class="possibility-h"> Satbayev Dormitory Мүмкіндіктері</h2>
+            <div class="possibility-img">
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ----------footer start---------- -->
+    <footer>
+        <div class="container">
+            <a href="#"><img src="../assets/Logo-1.svg" alt="Dormitory Almaty Satbayev" class="logo"></a>
+            <div class="footer-wrapper">
+                <h2>Satbayev University Электрондық Жатақханасы</h2>
+                <a href="#" class="a-rules">Пайдаланушы келісімі</a>
+                <a href="#" class="a-rules">Құпиялылық саясаты</a>
+                <span class="whom-footer">Satbayev University компаниясының дамуы</span>
+                <p class="p">2025 © <a href="https://satbayev.university/ru" target="_blank"
+                        class="cite">SATBAYEV.KZ</a>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>

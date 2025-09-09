@@ -1,0 +1,369 @@
+html,
+body {
+    font-family: "Montserrat", sans-serif;
+    background-color: #fafbfe;
+    user-select: none;
+    min-width: 320px;
+}
+
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    border: none;
+    background-color: transparent;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    max-width: 1170px;
+    padding: 0px 15px;
+    margin-left: auto;
+    margin-right: auto;
+    /* border: 1px solid red; */
+}
+
+
+/* -------------header---------- */
+.menu-icon {
+    display: none;
+}
+
+.first-part-header-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.lang-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.lang-toggle {
+    background: none;
+    border: none;
+    font-size: 14px;
+    cursor: pointer;
+    color: #333333cb;
+}
+
+.lang-menu {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 8px 0;
+    min-width: 80px;
+    display: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lang-menu li {
+    list-style: none;
+}
+
+.lang-menu a {
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+    color: #333333cb;
+}
+
+.lang-menu a:hover {
+    background: #f1f1f1;
+}
+
+.lang-menu.show {
+    display: block;
+}
+
+.sign-in {
+    color: #333333cb;
+}
+
+.dropdown-sign-in-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu-wrapper {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.menu-link {
+    color: #313a46;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.menu-link.selected {
+    color: #313a46;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.main-wrapper {
+    margin: 40px 0;
+    background-color: #bdb76b1a;
+    box-shadow: 0px 0px 20px 2px #6f6c404e;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+/* ----------header-end----------- */
+
+/* ------section -------------- */
+
+.first-wrapper {
+    display: flex;
+    gap: 40px;
+}
+
+h1 {
+    font-family: "Nunito", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.main-info {
+    font-family: "Nunito", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 50px;
+    min-width: 100px;
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.second-wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+
+.dorm {
+    font-family: "Nunito", sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.img-dorm {
+    max-width: 700px;
+    margin-bottom: 20px;
+    background-size: contain
+}
+
+.dorm-a {
+    color: #000000;
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    transition: 1s;
+}
+
+.dorm-a:hover {
+    color: #856300;
+}
+
+.h-p {
+    font-family: "Nunito", sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+
+}
+
+.img-dorm.plus {
+    max-width: 1100px;
+}
+
+.third-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+}
+
+
+/* --------------footer--------- */
+footer {
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+.footer-wrapper {
+    display: flex;
+    flex-direction: column;
+}
+
+footer .logo {
+    margin-bottom: 10px;
+}
+
+footer h2 {
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #1e293b;
+    margin-bottom: 20px;
+}
+
+.a-rules {
+    font-size: 16px;
+    font-weight: 400;
+    color: #1e293bd3;
+    line-height: 1.5;
+
+}
+
+.whom-footer {
+    margin: 20px 0;
+    font-size: 18px;
+    font-weight: 400;
+    color: #1e293bd3;
+}
+
+.p {
+    color: #94a3b8;
+    /* slate-400 */
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+.cite {
+    color: #94a3b8;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.cite:hover {
+    color: #0f172a;
+}
+
+/* ------- Adaptive Styles -------- */
+
+@media screen and (max-width: 1200px) {
+    .first-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .img-dorm,
+    .img-dorm.plus {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .main-info {
+        font-size: 20px;
+    }
+}
+
+@media screen and (max-width: 940px) {
+
+    header .logo {
+        display: none;
+    }
+
+    .menu-link {
+        display: none;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .first-part-header-wrapper {
+        margin-bottom: 0px;
+        margin-top: 30px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 24px;
+    }
+
+    .main-info {
+        font-size: 18px;
+    }
+
+    .dorm {
+        font-size: 24px;
+    }
+
+    .dorm-a {
+        font-size: 16px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    html,
+    body {
+        font-size: 14px;
+    }
+
+    .main-info {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    .menu-link {
+        font-size: 14px;
+    }
+
+    .img-dorm,
+    .img-dorm.plus {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .dorm {
+        font-size: 20px;
+    }
+
+    .dorm-a {
+        font-size: 14px;
+    }
+
+    .h-p {
+        font-size: 16px;
+    }
+
+    footer h2,
+    .a-rules,
+    .whom-footer,
+    .p {
+        font-size: 14px;
+        text-align: center;
+    }
+}

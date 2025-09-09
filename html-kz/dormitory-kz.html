@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/dormitory.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <title>Dormitory-info</title>
+</head>
+<!-- -------------header-------- -->
+
+<body>
+    <header>
+
+        <div class="container">
+            <div class="first-part-header-wrapper">
+                <a href="#">
+                    <img src="../assets/Logo-1.svg" alt="Dormitory Almaty Satbayev" class="logo">
+
+                    <img src="../assets/burger.svg" alt="menu" class="menu-icon">
+                </a>
+
+                <div class="dropdown-sign-in-wrapper">
+                    <div class="lang-dropdown">
+                        <button class="lang-toggle">KZ ▾</button>
+                        <ul class="lang-menu">
+                            <li><a href="../html/dormitory.html">RU</a></li>
+                            <li><a href="./index-eng.html">EN</a></li>
+                        </ul>
+                    </div>
+                    <script>
+                        document.querySelector('.lang-toggle').addEventListener('click', () => {
+                            document.querySelector('.lang-menu').classList.toggle('show');
+                        });
+
+                        window.addEventListener('click', function (e) {
+                            if (!e.target.closest('.lang-dropdown')) {
+                                document.querySelector('.lang-menu').classList.remove('show');
+                            }
+                        });
+                    </script>
+                    <div>
+                        <a href="../html-kz/sign-in-kz.html" class="sign-in">Кіру</a>
+                    </div>
+                </div>
+            </div>
+            <nav>
+                <ul class="menu-wrapper">
+                    <li><a href="https://satbayev.university/ru" class="menu-link">SU</a></li>
+                    <li><a href="../html-kz/index-kz.html" class="menu-link">Басты бет</a></li>
+                    <li><a href="../html-kz/dormitory-kz.html" class="menu-link  selected">Жатақханалар</a></li>
+                    <li><a href="#" class="menu-link">Статистика</a></li>
+                    <li><a href="#" class="menu-link">Аналитика</a></li>
+                    <li><a href="../html-kz/uni-kz.html" class="menu-link">Академиялық серіктестіктер</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <div class="container">
+            <div class="main-wrapper">
+                <div class="first-wrapper">
+                    <div>
+                        <h1>Жатақханалар туралы ақпарат</h1>
+                        <p class="main-info">🏠 Университеттің жатақханалары студенттерге ыңғайлы және қол жетімді
+                            шарттар
+                            оқу ғимараттарының жанында тұру. Әрбір корпус күнделікті өмірге қажетті барлық заттармен жабдықталған
+                            өмір:
+                            жайлы бөлмелер, асүйлер, душ бөлмелері, демалыс орындары, кір жуатын орындар және Wi-Fi. Барлық ғимараттар астында
+                            тәулік бойы
+                            күзетпен, ал ішкі тәртіпті кезекшілер мен әкімшілік қолдайды. Тұру
+                            жатақхана
+                            —
+                            бұл емес
+                            тек ыңғайлылық, сонымен қатар Достық студенттер қауымдастығының бір бөлігі болу мүмкіндігі
+                            жаңа
+                            достар және
+                            кампустың шынайы атмосферасын сезіну.
+                        </p>
+                    </div>
+                    <div class="second-wrapper">
+                        <div>
+                            <h2 class="dorm">№ 1 жатақхана</h2>
+
+                            <img src="../assets/dorm-img.png" alt="Общежитие № 1" class="img-dorm">
+
+                            <a href="https://2gis.kz/almaty/firm/9429940001030828/76.935087%2C43.236624?m=76.933449%2C43.236189%2F16.76"
+                                target="_blank" class="dorm-a"><span class="h-p">Мекен-жайы:</span> Алматы, Ғабдуллин көшесі,
+                                1</a>
+
+                            <p class="dorm-p"><span class="h-p">Телефон:</span> +7 (727) 292-74-07</p>
+                        </div>
+                        <div>
+                            <h2 class="dorm">№ 2 жатақхана</h2>
+                            <img src="../assets/dorm-img.png" alt="Общежитие № 1" class="img-dorm">
+                            <a href="https://2gis.kz/almaty/firm/9429940001030826/76.934293%2C43.235915?m=76.933449%2C43.236189%2F16.76"
+                                target="_blank" class="dorm-a"><span class="h-p">Мекен-жайы:</span> Алматы, Ғабдуллин көшесі,
+                                2</a>
+                            <p class="dorm-p"><span class="h-p">Телефон:</span> +7 (727) 292-90-28</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="third-wrapper">
+                    <div>
+                        <h2 class="dorm">№ 3 жатақхана</h2>
+                        <img src="../assets/dorm-img.png" alt="Общежитие № 1" class="img-dorm plus">
+                        <a href="https://2gis.kz/almaty/firm/9429940001030824/76.934072%2C43.236331?m=76.93654%2C43.233406%2F15.94"
+                            target="_blank" class="dorm-a"><span class="h-p">Мекен-жайы:</span> Алматы, Ғабдуллин көшесі,
+                            3</a>
+                        <p class="dorm-p"><span class="h-p">Телефон:</span> +7 (727) 292-90-03</p>
+                    </div>
+                    <div>
+                        <h2 class="dorm">№ 4 жатақхана</h2>
+                        <img src="../assets/dorm-img.png" alt="Общежитие № 1" class="img-dorm plus">
+                        <a href="https://2gis.kz/almaty/firm/9429940001030832/76.933405%2C43.235912?m=76.93654%2C43.233406%2F15.94"
+                            target="_blank" class="dorm-a"><span class="h-p">Мекен-жайы:</span> Алматы, Ғабдуллин көшесі,
+                            5</a>
+                        <p class="dorm-p"><span class="h-p">Телефон:</span> +7 (727) 292-90-16</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ---------------footer----------- -->
+    <footer>
+
+        <div class="container">
+            <a href="#"><img src="../assets/Logo-1.svg" alt="Dormitory Almaty Satbayev" class="logo"></a>
+            <div class="footer-wrapper">
+                <h2>Satbayev University Электрондық Жатақханасы</h2>
+                <a href="#" class="a-rules">Пайдаланушы келісімі</a>
+                <a href="#" class="a-rules">Құпиялылық саясаты</a>
+                <span class="whom-footer">Satbayev University компаниясының дамуы</span>
+                <p class="p">2025 © <a href="https://satbayev.university/ru" target="_blank"
+                        class="cite">SATBAYEV.KZ</a>
+                </p>
+            </div>
+
+        </div>
+    </footer>
+</body>
+
+</html>
